@@ -18,8 +18,5 @@ Batteries/
 
 # Output directories
 outputs/
-outputs2/
 /outputs
-/outputs2
 **/outputs/**
-**/outputs2/**

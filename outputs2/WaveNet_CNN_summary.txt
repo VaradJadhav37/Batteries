@@ -1,0 +1,48 @@
+Model Summary: WaveNet CNN
+========================================
+WaveNetCNN(
+  (input_proj): Conv1d(3, 64, kernel_size=(1,), stride=(1,))
+  (blocks): ModuleList(
+    (0): WaveNetBlock(
+      (conv_f): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(1,))
+      (conv_g): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(1,))
+      (res): Conv1d(64, 64, kernel_size=(1,), stride=(1,))
+    )
+    (1): WaveNetBlock(
+      (conv_f): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(2,), dilation=(2,))
+      (conv_g): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(2,), dilation=(2,))
+      (res): Conv1d(64, 64, kernel_size=(1,), stride=(1,))
+    )
+    (2): WaveNetBlock(
+      (conv_f): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(4,), dilation=(4,))
+      (conv_g): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(4,), dilation=(4,))
+      (res): Conv1d(64, 64, kernel_size=(1,), stride=(1,))
+    )
+    (3): WaveNetBlock(
+      (conv_f): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(8,), dilation=(8,))
+      (conv_g): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(8,), dilation=(8,))
+      (res): Conv1d(64, 64, kernel_size=(1,), stride=(1,))
+    )
+    (4): WaveNetBlock(
+      (conv_f): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(16,), dilation=(16,))
+      (conv_g): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(16,), dilation=(16,))
+      (res): Conv1d(64, 64, kernel_size=(1,), stride=(1,))
+    )
+    (5): WaveNetBlock(
+      (conv_f): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(32,), dilation=(32,))
+      (conv_g): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(32,), dilation=(32,))
+      (res): Conv1d(64, 64, kernel_size=(1,), stride=(1,))
+    )
+    (6): WaveNetBlock(
+      (conv_f): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(64,), dilation=(64,))
+      (conv_g): Conv1d(64, 64, kernel_size=(2,), stride=(1,), padding=(64,), dilation=(64,))
+      (res): Conv1d(64, 64, kernel_size=(1,), stride=(1,))
+    )
+  )
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+  (drop): Dropout(p=0.2, inplace=False)
+  (soh_head): Linear(in_features=64, out_features=1, bias=True)
+  (rul_head): Linear(in_features=64, out_features=1, bias=True)
+)
+
+Total Parameters: 145,218

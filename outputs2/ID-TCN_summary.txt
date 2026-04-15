@@ -1,0 +1,61 @@
+Model Summary: ID-TCN
+========================================
+IDTCNModel(
+  (init_conv): Conv1d(3, 64, kernel_size=(1,), stride=(1,))
+  (blocks): Sequential(
+    (0): InceptionDSBlock(
+      (branch3): DepthwiseSeparableConv(
+        (depthwise): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(1,), groups=64)
+        (pointwise): Conv1d(64, 21, kernel_size=(1,), stride=(1,))
+      )
+      (branch5): DepthwiseSeparableConv(
+        (depthwise): Conv1d(64, 64, kernel_size=(5,), stride=(1,), padding=(2,), groups=64)
+        (pointwise): Conv1d(64, 21, kernel_size=(1,), stride=(1,))
+      )
+      (branch7): DepthwiseSeparableConv(
+        (depthwise): Conv1d(64, 64, kernel_size=(7,), stride=(1,), padding=(3,), groups=64)
+        (pointwise): Conv1d(64, 22, kernel_size=(1,), stride=(1,))
+      )
+      (se): SEBlock(
+        (avg_pool): AdaptiveAvgPool1d(output_size=1)
+        (fc): Sequential(
+          (0): Linear(in_features=64, out_features=4, bias=False)
+          (1): ReLU(inplace=True)
+          (2): Linear(in_features=4, out_features=64, bias=False)
+          (3): Sigmoid()
+        )
+      )
+      (res): Identity()
+    )
+    (1): InceptionDSBlock(
+      (branch3): DepthwiseSeparableConv(
+        (depthwise): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(1,), groups=64)
+        (pointwise): Conv1d(64, 21, kernel_size=(1,), stride=(1,))
+      )
+      (branch5): DepthwiseSeparableConv(
+        (depthwise): Conv1d(64, 64, kernel_size=(5,), stride=(1,), padding=(2,), groups=64)
+        (pointwise): Conv1d(64, 21, kernel_size=(1,), stride=(1,))
+      )
+      (branch7): DepthwiseSeparableConv(
+        (depthwise): Conv1d(64, 64, kernel_size=(7,), stride=(1,), padding=(3,), groups=64)
+        (pointwise): Conv1d(64, 22, kernel_size=(1,), stride=(1,))
+      )
+      (se): SEBlock(
+        (avg_pool): AdaptiveAvgPool1d(output_size=1)
+        (fc): Sequential(
+          (0): Linear(in_features=64, out_features=4, bias=False)
+          (1): ReLU(inplace=True)
+          (2): Linear(in_features=4, out_features=64, bias=False)
+          (3): Sigmoid()
+        )
+      )
+      (res): Identity()
+    )
+  )
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+  (drop): Dropout(p=0.2, inplace=False)
+  (soh_head): Linear(in_features=64, out_features=1, bias=True)
+  (rul_head): Linear(in_features=64, out_features=1, bias=True)
+)
+
+Total Parameters: 12,162

@@ -1,0 +1,11 @@
+Model Summary: BiGRU
+========================================
+BiGRUModel(
+  (bigru): GRU(3, 32, num_layers=2, batch_first=True, dropout=0.2, bidirectional=True)
+  (norm): LayerNorm((64,), eps=1e-05, elementwise_affine=True)
+  (drop): Dropout(p=0.2, inplace=False)
+  (soh_head): Linear(in_features=64, out_features=1, bias=True)
+  (rul_head): Linear(in_features=64, out_features=1, bias=True)
+)
+
+Total Parameters: 26,178
