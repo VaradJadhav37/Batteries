@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Large Data
+*.mat
+Batteries/
+
+# Logs
+*.log
+
+# Models / Checkpoints
+*.pth
+
+# Output directories
+outputs/
+outputs2/
+/outputs
+/outputs2
+**/outputs/**
+**/outputs2/**
