@@ -20,3 +20,8 @@ Batteries/
 outputs/
 /outputs
 **/outputs/**
+final_outputs/
+final_training/
+
+# Zipped packages
+*.zip
